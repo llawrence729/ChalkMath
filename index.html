@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CalcBoard - Free Online Chalkboard with a Calculator</title>
+<meta name="description" content="A free online chalkboard for the classroom: draw, write and sketch math with chalk colors, shapes and grid paper, plus a floating scientific calculator.">
+<meta name="keywords" content="online chalkboard, online whiteboard, classroom board, drawing board for math, virtual blackboard, whiteboard with calculator, graph paper online">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="CalcBoard">
+
+
+
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="CalcBoard">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CalcBoard - Free Online Chalkboard with a Calculator">
+<meta property="og:description" content="A free online chalkboard for the classroom: draw, write and sketch math with chalk colors, shapes and grid paper, plus a floating scientific calculator.">
+
+<meta property="og:image" content="https://calcboard.net/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CalcBoard online chalkboard with a floating calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CalcBoard - Free Online Chalkboard with a Calculator">
+<meta name="twitter:description" content="A free online chalkboard for the classroom: draw, write and sketch math with chalk colors, shapes and grid paper, plus a floating scientific calculator.">
+<meta name="twitter:image" content="https://calcboard.net/assets/img/og.png">
+<meta name="twitter:image:alt" content="CalcBoard online chalkboard with a floating calculator">
+<meta name="theme-color" content="#8a5a33">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap-index.xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&amp;family=Nunito:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/fontawesome.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/solid.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/regular.min.css" media="print" onload="this.media='all'">
+<style>:root{--wood:#8a5a33;--wood2:#6e4526;--board:#2e5641;--ink:#22303a;--muted:#5d6b74;--line:#e3ddd0;--bg:#f7f3ea;--surface:#ffffff;--soft:#efe9dc;--chalk:#f4f1e6;--accent:#e8a33d;--accentInk:#6b4300;--red:#d9573f;--font-sans:Nunito,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--font-hand:'Patrick Hand','Comic Sans MS',cursive;}</style>
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/vault.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://calcboard.net/#org","name":"CalcBoard","url":"https://calcboard.net","logo":{"@type":"ImageObject","url":"https://calcboard.net/assets/img/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://calcboard.net/#website","url":"https://calcboard.net","name":"CalcBoard","description":"A free online chalkboard for the classroom: draw, write and sketch math with chalk colors, shapes and grid paper, plus a floating scientific calculator.","inLanguage":"en","publisher":{"@id":"https://calcboard.net/#org"}},{"@type":"WebApplication","name":"CalcBoard","url":"https://calcboard.net/","applicationCategory":"EducationalApplication","operatingSystem":"Any (runs in the browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"A free online chalkboard for the classroom: draw, write and sketch math with chalk colors, shapes and grid paper, plus a floating scientific calculator.","featureList":["Chalk and marker pens in six colours and three sizes","Lines, arrows, rectangles and circles that snap neatly","Plain board, ruled lines or graph-paper grid","Green chalkboard, blackboard or whiteboard","A draggable scientific calculator that never covers your work","Undo, redo and a one-tap clean board","Save your board as a picture to share or print","Full-screen mode for projectors and smart boards"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is CalcBoard free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The board and the calculator are completely free, with no account or download."}},{"@type":"Question","name":"Does it work on a phone or tablet?","acceptedAnswer":{"@type":"Answer","text":"Yes. Draw with your finger or a stylus. On small screens the tools sit in a scrollable tray and the calculator folds away into a button."}},{"@type":"Question","name":"Is my drawing saved?","acceptedAnswer":{"@type":"Answer","text":"Your drawing stays in the browser tab while you work. Use the download button to keep a copy as a PNG image before you close the page."}},{"@type":"Question","name":"Can I use it on an interactive whiteboard?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open CalcBoard in the board's browser, tap the full-screen button, and draw with the pen or your finger."}},{"@type":"Question","name":"Do the calculator's trig keys use degrees?","acceptedAnswer":{"@type":"Answer","text":"Yes, sin, cos and tan work in degrees, which is what most school lessons use."}},{"@type":"Question","name":"Is anything uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. Your drawing and calculations never leave your device."}}]}</script>
+</head>
+<body class="page-board">
+
+<header class="bar">
+  <div class="bar-in">
+    <a href="/" class="brand" aria-label="CalcBoard home"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect x="1" y="3" width="30" height="22" rx="3" fill="#8a5a33"/><rect x="3.5" y="5.5" width="25" height="17" rx="1.5" fill="#2e5641"/><path d="M8 11h5M10.5 8.5v5M18 11h6M8.5 17.5l3.5-.1M18 16h6M18 19h6" stroke="#f4f1e6" stroke-width="1.6" stroke-linecap="round"/><rect x="7" y="25" width="18" height="3" rx="1.5" fill="#c99a63"/></svg><span>Calc<b>Board</b></span></a>
+    <p class="bar-tag">Draw, explain and calculate on one board</p>
+    <nav class="bar-nav" aria-label="Main"><a href="/">Board</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="#how-it-works">How it works</a></nav>
+    <button class="burger" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="sheet" id="mobile-nav" aria-label="Mobile">
+    <a href="/"><i class="fa-solid fa-chalkboard"></i>Board</a><a href="/#how-it-works"><i class="fa-solid fa-circle-question"></i>How it works</a><a href="/about/"><i class="fa-solid fa-circle-info"></i>About</a><a href="/contact/"><i class="fa-solid fa-envelope"></i>Contact</a><a href="/privacy/"><i class="fa-solid fa-shield-halved"></i>Privacy</a><a href="/terms/"><i class="fa-solid fa-file-lines"></i>Terms</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="stage" id="stage" aria-label="Drawing board">
+  <div class="frame">
+    <div class="board theme-green paper-none" id="board">
+      <canvas id="cb-canvas" aria-label="Chalkboard drawing area" role="img"></canvas>
+      <input type="text" class="cb-text" id="cb-text" placeholder="Type, then press Enter" aria-label="Text to write on the board" hidden>
+      <p class="board-hint" id="board-hint">Pick a chalk colour and start drawing</p>
+    </div>
+    <div class="tray" role="toolbar" aria-label="Board tools">
+      <div class="tgroup" aria-label="Tools">
+        <button class="tool on" data-tool="pen" title="Chalk (P)" aria-pressed="true"><i class="fa-solid fa-pen"></i><span>Chalk</span></button>
+        <button class="tool" data-tool="marker" title="Highlighter (H)" aria-pressed="false"><i class="fa-solid fa-highlighter"></i><span>Marker</span></button>
+        <button class="tool" data-tool="eraser" title="Eraser (E)" aria-pressed="false"><i class="fa-solid fa-eraser"></i><span>Eraser</span></button>
+        <button class="tool" data-tool="text" title="Text (T)" aria-pressed="false"><i class="fa-solid fa-font"></i><span>Text</span></button>
+      </div>
+      <div class="tgroup" aria-label="Shapes">
+        <button class="tool" data-tool="line" title="Line (L)" aria-pressed="false"><i class="fa-solid fa-minus fa-rotate-by" style="--fa-rotate-angle:-45deg"></i><span>Line</span></button>
+        <button class="tool" data-tool="arrow" title="Arrow (A)" aria-pressed="false"><i class="fa-solid fa-arrow-right-long"></i><span>Arrow</span></button>
+        <button class="tool" data-tool="rect" title="Rectangle (R)" aria-pressed="false"><i class="fa-regular fa-square"></i><span>Box</span></button>
+        <button class="tool" data-tool="circle" title="Circle (C)" aria-pressed="false"><i class="fa-regular fa-circle"></i><span>Circle</span></button>
+      </div>
+      <div class="tgroup swatches" id="swatches" aria-label="Colours"></div>
+      <div class="tgroup" aria-label="Size">
+        <button class="size" data-size="1" title="Thin" aria-pressed="false"><span style="--d:5px"></span></button>
+        <button class="size on" data-size="2" title="Medium" aria-pressed="true"><span style="--d:9px"></span></button>
+        <button class="size" data-size="3" title="Thick" aria-pressed="false"><span style="--d:14px"></span></button>
+      </div>
+      <div class="tgroup" aria-label="Actions">
+        <button class="act" id="cb-undo" title="Undo (Ctrl+Z)"><i class="fa-solid fa-rotate-left"></i><span>Undo</span></button>
+        <button class="act" id="cb-redo" title="Redo (Ctrl+Y)"><i class="fa-solid fa-rotate-right"></i><span>Redo</span></button>
+        <div class="pop-wrap">
+          <button class="act" id="cb-bg-btn" title="Board and paper" aria-expanded="false"><i class="fa-solid fa-palette"></i><span>Board</span></button>
+          <div class="pop" id="cb-bg-pop" role="dialog" aria-label="Board and paper">
+            <p>Board</p>
+            <div class="pop-row"><button data-theme="green" class="on">Green</button><button data-theme="black">Black</button><button data-theme="white">White</button></div>
+            <p>Paper</p>
+            <div class="pop-row"><button data-paper="none" class="on">Plain</button><button data-paper="lines">Lines</button><button data-paper="grid">Grid</button></div>
+          </div>
+        </div>
+        <button class="act" id="cb-save" title="Download as image"><i class="fa-solid fa-download"></i><span>Save</span></button>
+        <button class="act" id="cb-full" title="Full screen"><i class="fa-solid fa-expand"></i><span>Full</span></button>
+        <button class="act act-warn" id="cb-clear" title="Clear the board"><i class="fa-solid fa-trash-can"></i><span>Clear</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="float-calc" id="float-calc" role="dialog" aria-label="Calculator">
+    <div class="fc-handle" id="fc-handle"><i class="fa-solid fa-grip-vertical"></i><span>Calculator</span><button type="button" class="fc-min" id="fc-min" aria-label="Minimise calculator"><i class="fa-solid fa-minus"></i></button></div>
+    <div class="calc-widget cb-calc">
+      <div class="calc-head">
+        <span class="calc-name">Scientific</span>
+        <label class="code-toggle-wrap" for="vault-toggle"><span class="code-toggle-label">Code Mode</span><input type="checkbox" id="vault-toggle" class="code-toggle-input"><span class="code-toggle-track"><span class="code-toggle-thumb"></span></span></label>
+      </div>
+      <div class="calc-display-wrap"><div class="calc-expr" id="calc-expr"></div><div class="calc-display" id="calc-display">0</div></div>
+      <div class="calc-grid cb-grid">
+        <button class="cbtn cbtn-fn" onclick="calcFn('Math.sin(x*Math.PI/180)')"><span class="letter">sin</span></button>
+        <button class="cbtn cbtn-fn" onclick="calcFn('Math.cos(x*Math.PI/180)')"><span class="letter">cos</span></button>
+        <button class="cbtn cbtn-fn" onclick="calcFn('Math.tan(x*Math.PI/180)')"><span class="letter">tan</span></button>
+        <button class="cbtn cbtn-fn" onclick="calcFn('Math.sqrt(x)')" aria-label="square root"><span class="letter">√</span></button>
+        <button class="cbtn cbtn-fn" onclick="calcFn('x*x')" aria-label="square"><span class="letter">x²</span></button>
+        <button class="cbtn cbtn-fn" onclick="calcConst('Math.PI')" aria-label="pi"><span class="letter">π</span></button>
+        <button class="cbtn cbtn-fn" onclick="calcFn('Math.log10(x)')"><span class="letter">log</span></button>
+        <button class="cbtn cbtn-fn" onclick="calcFn('x/100')" aria-label="percent"><span class="letter">%</span></button>
+        <button class="cbtn cbtn-cl" onclick="calcClear()" aria-label="All clear"><span class="letter">AC</span></button>
+        <button class="cbtn cbtn-cl" onclick="calcBack()" aria-label="Delete"><span class="letter">⌫</span></button>
+        <button class="cbtn cbtn-op" onclick="calcParen('(')"><span class="letter">(</span></button>
+        <button class="cbtn cbtn-op" onclick="calcParen(')')"><span class="letter">)</span></button>
+        <button class="cbtn cbtn-num" onclick="calcDigit('7')"><span class="letter">7</span></button><button class="cbtn cbtn-num" onclick="calcDigit('8')"><span class="letter">8</span></button><button class="cbtn cbtn-num" onclick="calcDigit('9')"><span class="letter">9</span></button>
+        <button class="cbtn cbtn-op" onclick="calcOp('÷')" aria-label="divide"><span class="letter">÷</span></button>
+        <button class="cbtn cbtn-num" onclick="calcDigit('4')"><span class="letter">4</span></button><button class="cbtn cbtn-num" onclick="calcDigit('5')"><span class="letter">5</span></button><button class="cbtn cbtn-num" onclick="calcDigit('6')"><span class="letter">6</span></button>
+        <button class="cbtn cbtn-op" onclick="calcOp('×')" aria-label="times"><span class="letter">×</span></button>
+        <button class="cbtn cbtn-num" onclick="calcDigit('1')"><span class="letter">1</span></button><button class="cbtn cbtn-num" onclick="calcDigit('2')"><span class="letter">2</span></button><button class="cbtn cbtn-num" onclick="calcDigit('3')"><span class="letter">3</span></button>
+        <button class="cbtn cbtn-op" onclick="calcOp('-')" aria-label="minus"><span class="letter">−</span></button>
+        <button class="cbtn cbtn-num" onclick="calcDigit('0')"><span class="letter">0</span></button>
+        <button class="cbtn cbtn-num" onclick="calcDot()" aria-label="decimal point"><span class="letter">.</span></button>
+        <button class="cbtn cbtn-eq" onclick="calcEquals()" aria-label="equals"><span class="letter">=</span></button>
+        <button class="cbtn cbtn-op" onclick="calcOp('+')" aria-label="plus"><span class="letter">+</span></button>
+      </div>
+    </div>
+  </div>
+  <button class="calc-fab" id="calc-fab" type="button" aria-label="Open calculator" hidden><i class="fa-solid fa-calculator"></i><span>Calculator</span></button>
+</section>
+
+<section class="info" id="how-it-works">
+  <div class="wrap">
+    
+    <div class="info-head">
+      <h1>A free online chalkboard with a calculator built in</h1>
+      <p>CalcBoard is a classroom chalkboard that lives in your browser. Write with chalk in six colours, draw straight lines, boxes, circles and arrows, switch to graph paper or a whiteboard, and keep a scientific calculator floating beside your work. It is free, needs no account and works on laptops, tablets, phones and interactive classroom screens.</p>
+    </div>
+    <ul class="feats"><li><i class="fa-solid fa-pen"></i><span>Chalk and marker pens in six colours and three sizes</span></li><li><i class="fa-solid fa-shapes"></i><span>Lines, arrows, rectangles and circles that snap neatly</span></li><li><i class="fa-solid fa-border-all"></i><span>Plain board, ruled lines or graph-paper grid</span></li><li><i class="fa-solid fa-palette"></i><span>Green chalkboard, blackboard or whiteboard</span></li><li><i class="fa-solid fa-calculator"></i><span>A draggable scientific calculator that never covers your work</span></li><li><i class="fa-solid fa-rotate-left"></i><span>Undo, redo and a one-tap clean board</span></li><li><i class="fa-solid fa-download"></i><span>Save your board as a picture to share or print</span></li><li><i class="fa-solid fa-expand"></i><span>Full-screen mode for projectors and smart boards</span></li></ul>
+    <div class="two">
+      <div>
+        <h2>How to use the board</h2>
+        <ol class="steps"><li><strong>Pick a tool</strong><span>Choose chalk, marker, eraser or a shape from the tray under the board.</span></li><li><strong>Draw</strong><span>Use a mouse, trackpad, finger or stylus. Shapes follow your drag from corner to corner.</span></li><li><strong>Calculate</strong><span>Drag the calculator wherever it is out of the way, or tuck it into the corner with the minus button.</span></li><li><strong>Save or clear</strong><span>Download the board as an image, or wipe it clean for the next problem.</span></li></ol>
+        <h2 class="mt">Keyboard shortcuts</h2>
+        <dl class="keys"><div><dt>P / H / E / T</dt><dd>Chalk, marker, eraser, text</dd></div><div><dt>L / A / R / C</dt><dd>Line, arrow, box, circle</dd></div><div><dt>Ctrl + Z / Ctrl + Y</dt><dd>Undo / redo</dd></div><div><dt>0 - 9, + - * /, Enter</dt><dd>Type into the calculator</dd></div></dl>
+      </div>
+      <div>
+        <h2>Ways to use it</h2>
+        <div class="uses"><div class="use"><h3>Teaching a lesson</h3><p>Project the board, switch to full screen and work through examples live. The grid makes graphs and number lines tidy.</p></div><div class="use"><h3>Homework and revision</h3><p>Sketch a diagram, label it and check the arithmetic with the calculator without switching apps.</p></div><div class="use"><h3>Tutoring online</h3><p>Share your screen and explain a problem step by step, then save the board to send afterwards.</p></div><div class="use"><h3>Quick sketches</h3><p>Fractions as pizzas, angles, number lines, area models: draw it, explain it, wipe it.</p></div></div>
+      </div>
+    </div>
+    <h2 class="mt">Questions</h2>
+    <div class="faq-list"><details class="faq-item"><summary><span>Is CalcBoard free?</span><i class="fa-solid fa-plus"></i></summary><div class="faq-body"><p>Yes. The board and the calculator are completely free, with no account or download.</p></div></details><details class="faq-item"><summary><span>Does it work on a phone or tablet?</span><i class="fa-solid fa-plus"></i></summary><div class="faq-body"><p>Yes. Draw with your finger or a stylus. On small screens the tools sit in a scrollable tray and the calculator folds away into a button.</p></div></details><details class="faq-item"><summary><span>Is my drawing saved?</span><i class="fa-solid fa-plus"></i></summary><div class="faq-body"><p>Your drawing stays in the browser tab while you work. Use the download button to keep a copy as a PNG image before you close the page.</p></div></details><details class="faq-item"><summary><span>Can I use it on an interactive whiteboard?</span><i class="fa-solid fa-plus"></i></summary><div class="faq-body"><p>Yes. Open CalcBoard in the board's browser, tap the full-screen button, and draw with the pen or your finger.</p></div></details><details class="faq-item"><summary><span>Do the calculator&#39;s trig keys use degrees?</span><i class="fa-solid fa-plus"></i></summary><div class="faq-body"><p>Yes, sin, cos and tan work in degrees, which is what most school lessons use.</p></div></details><details class="faq-item"><summary><span>Is anything uploaded?</span><i class="fa-solid fa-plus"></i></summary><div class="faq-body"><p>No. Your drawing and calculations never leave your device.</p></div></details></div>
+  </div>
+</section>
+
+<!-- ══ VAULT OVERLAY ══ -->
+<script type="text/template" id="vault-tpl"><div id="vault-overlay" class="vault-overlay" aria-hidden="true">
+
+  <!-- Top bar -->
+  <div class="vault-topbar">
+    <button class="vault-sidebar-toggle" id="vault-sidebar-toggle" title="Toggle sidebar" aria-label="Toggle sidebar">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/></svg>
+    </button>
+    <span class="vault-esc-hint" id="vault-esc-hint"><kbd>Esc</kbd> to exit<button class="vault-esc-close" id="vault-esc-close" aria-label="Dismiss">✕</button></span>
+    <button class="vault-topbar-btn" id="vault-back-btn" title="Back to grid" style="display:none">← Back</button>
+    <div class="vault-topbar-center">
+      <div class="vault-top-games" id="vault-top-games"></div>
+      <div class="vault-search-wrap">
+        <svg class="vault-search-icon" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="vault-search" class="vault-search" placeholder="Search…" autocomplete="off" spellcheck="false">
+        <button id="vault-search-clear" class="vault-search-clear" aria-label="Clear search" style="display:none">✕</button>
+      </div>
+    </div>
+    <button class="vault-topbar-btn vault-fav-topbar-btn" id="vault-fav-btn" title="Favourites"><i class="fa-solid fa-heart"></i><span class="vault-fav-count" id="vault-fav-count" style="display:none">0</span></button>
+<button class="vault-topbar-btn" id="vault-theme-btn" title="Toggle theme">Dark</button>
+<button class="vault-topbar-btn" id="vault-code-btn" title="Change unlock code"><i class="fa-solid fa-key"></i></button>
+    <button class="vault-topbar-btn" id="vault-close-btn" title="Close">✕<span class="vault-close-label">Exit</span></button>
+  </div>
+
+  <!-- Change vault unlock code - client-side only, localStorage, nothing sent anywhere -->
+  <div class="vault-code-panel" id="vault-code-panel" style="display:none">
+    <div class="vault-code-panel-inner">
+      <p class="vault-code-panel-title">Change Unlock Code</p>
+      <p class="vault-code-panel-desc">Set your own 4-digit code to open this vault from the calculator. Saved only on this device - nothing is sent anywhere.</p>
+      <input type="text" id="vault-code-input" class="vault-code-input" maxlength="4" inputmode="numeric" pattern="[0-9]*" placeholder="0000" autocomplete="off">
+      <p class="vault-code-panel-msg" id="vault-code-panel-msg"></p>
+      <div class="vault-code-panel-btns">
+        <button class="vault-topbar-btn" id="vault-code-save">Save</button>
+        <button class="vault-topbar-btn" id="vault-code-reset">Reset to 0000</button>
+        <button class="vault-topbar-btn" id="vault-code-cancel">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Backup Discord bar -->
+  <div class="vault-discord-bar" id="vault-discord-bar">
+    <span class="vault-discord-bar-text"><svg class="vault-discord-ico" width="16" height="16" viewBox="0 0 640 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M524.531,69.836a1.5,1.5,0,0,0-.764-.7A485.065,485.065,0,0,0,404.081,32.03a1.816,1.816,0,0,0-1.923.91,337.461,337.461,0,0,0-14.9,30.6,447.848,447.848,0,0,0-134.426,0,309.541,309.541,0,0,0-15.135-30.6,1.89,1.89,0,0,0-1.924-.91A483.689,483.689,0,0,0,116.085,69.137a1.712,1.712,0,0,0-.788.676C39.068,183.651,18.186,294.69,28.43,404.354a2.016,2.016,0,0,0,.765,1.375A487.666,487.666,0,0,0,176.02,479.918a1.9,1.9,0,0,0,2.063-.676A348.2,348.2,0,0,0,208.12,430.4a1.86,1.86,0,0,0-1.019-2.588,321.173,321.173,0,0,1-45.868-21.853,1.885,1.885,0,0,1-.185-3.126c3.082-2.309,6.166-4.711,9.109-7.137a1.819,1.819,0,0,1,1.9-.256c96.229,43.917,200.41,43.917,295.5,0a1.812,1.812,0,0,1,1.924.233c2.944,2.426,6.027,4.851,9.132,7.16a1.884,1.884,0,0,1-.162,3.126,301.407,301.407,0,0,1-45.89,21.83,1.875,1.875,0,0,0-1,2.611,391.055,391.055,0,0,0,30.014,48.815,1.864,1.864,0,0,0,2.063.7A486.048,486.048,0,0,0,610.7,405.729a1.882,1.882,0,0,0,.765-1.352C623.729,277.594,590.933,167.465,524.531,69.836ZM222.491,337.58c-28.972,0-52.844-26.587-52.844-59.239S193.056,219.1,222.491,219.1c29.665,0,53.306,26.82,52.843,59.239C275.334,310.993,251.924,337.58,222.491,337.58Zm195.38,0c-28.971,0-52.843-26.587-52.843-59.239S388.437,219.1,417.871,219.1c29.667,0,53.307,26.82,52.844,59.239C470.715,310.993,447.538,337.58,417.871,337.58Z"/></svg> All CalcBoard Links - join our backup Discord server</span>
+    <a href="https://discord.gg/xRVWnzZxuu" target="_blank" rel="noopener noreferrer" class="vault-discord-bar-btn">Join Discord</a>
+    <button class="vault-discord-bar-close" id="vault-discord-bar-close" aria-label="Dismiss">&#10005;</button>
+  </div>
+
+  <!-- Grid view: sidebar + grid -->
+
+  <div id="vault-grid-view" class="vault-body">
+    <aside class="vault-cat-sidebar">
+      <a class="vault-cat-link active" href="#" data-cat=""><i class="fa-solid fa-gamepad"></i>All</a>
+      <a class="vault-cat-link vault-fav-link" href="#" id="vault-fav-cat" data-cat="__favs__"><i class="fa-solid fa-heart"></i>Favourites<span class="vault-fav-count-side" id="vault-fav-count-side" style="display:none">0</span></a>
+      <a class="vault-cat-link" href="#" data-cat="action"><i class="fa-solid fa-bolt"></i>Action<span class="v-cat-badge v-cat-badge-hot">Hot</span></a>
+      <a class="vault-cat-link" href="#" data-cat="adventure"><i class="fa-solid fa-compass"></i>Adventure</a>
+      <a class="vault-cat-link" href="#" data-cat="arcade"><i class="fa-solid fa-dice"></i>Arcade<span class="v-cat-badge v-cat-badge-top">Top</span></a>
+      <a class="vault-cat-link" href="#" data-cat="casual"><i class="fa-solid fa-face-smile"></i>Casual</a>
+      <a class="vault-cat-link" href="#" data-cat="horror"><i class="fa-solid fa-ghost"></i>Horror<span class="v-cat-badge v-cat-badge-new">New</span></a>
+      <a class="vault-cat-link" href="#" data-cat="idle"><i class="fa-solid fa-clock"></i>Idle</a>
+      <a class="vault-cat-link" href="#" data-cat="io"><i class="fa-solid fa-globe"></i>IO<span class="v-cat-badge v-cat-badge-top">Top</span></a>
+      <a class="vault-cat-link" href="#" data-cat="platformer"><i class="fa-solid fa-person-running"></i>Platformer</a>
+      <a class="vault-cat-link" href="#" data-cat="puzzle"><i class="fa-solid fa-puzzle-piece"></i>Puzzle</a>
+      <a class="vault-cat-link" href="#" data-cat="racing"><i class="fa-solid fa-flag-checkered"></i>Racing<span class="v-cat-badge v-cat-badge-new">New</span></a>
+      <a class="vault-cat-link" href="#" data-cat="shooter"><i class="fa-solid fa-crosshairs"></i>Shooter<span class="v-cat-badge v-cat-badge-hot">Hot</span></a>
+      <a class="vault-cat-link" href="#" data-cat="sports"><i class="fa-solid fa-futbol"></i>Sports</a>
+      <a class="vault-cat-link" href="#" data-cat="strategy"><i class="fa-solid fa-chess"></i>Strategy</a>
+      <a class="vault-cat-link" href="#" data-cat="open-world"><i class="fa-solid fa-map-location-dot"></i>Open World</a>
+      <a class="vault-cat-link" href="#" data-cat="multiplayer"><i class="fa-solid fa-tower-broadcast"></i>Multiplayer</a>
+      <a class="vault-cat-link vault-codes-link" href="#" id="vault-codes-tab"><i class="fa-solid fa-key"></i>Secret Codes</a>
+      <button class="vault-cat-exit-btn" onclick="closeVault()"><i class="fa-solid fa-right-from-bracket"></i>Exit</button>
+    </aside>
+    <div class="vault-main-area">
+      
+      <div id="vault-grid" class="vault-grid"></div>
+
+      <!-- Secret Codes panel -->
+      <div id="vault-codes-panel" class="vault-codes-panel" style="display:none">
+        <div class="codes-header">
+          <h2 class="codes-title">Secret Codes</h2>
+          <input type="text" id="codes-search" class="codes-search" placeholder="Search games...">
+        </div>
+        <div id="codes-list" class="codes-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Play view -->
+  <div id="vault-play-view" class="vault-play-view" style="display:none">
+    <div class="vault-split">
+      <div class="vault-side-left" id="vault-sidebar">
+        <p class="vault-side-label">More</p>
+        <div id="vault-side-cards"></div>
+      </div>
+      <div class="vault-main-frame" style="position:relative">
+        <div class="vault-frame-header">
+          <div class="vault-frame-left">
+            <button class="vault-topbar-btn" id="vault-frame-back-btn" title="Back to grid">← Back</button>
+          </div>
+          <div class="vault-frame-center">
+            <span id="vault-play-title" class="vault-play-title"></span>
+          </div>
+          <div class="vault-frame-btns">
+            <button class="vault-play-fav-btn" id="vault-play-fav-btn" aria-label="Favourite" title="Favourite"><i class="fa-regular fa-heart"></i></button>
+            <button class="vault-fs-btn" id="vault-fs-btn" title="Fullscreen">⛶</button>
+          </div>
+        </div>
+        <!-- Splash screen shown before game load -->
+        <div id="vault-splash" class="vault-splash">
+          <!-- Blurred background: 3 game thumbs -->
+          <div class="vsplash-bg" aria-hidden="true">
+            <img class="vsplash-bg-img" id="vsb-img-1" src="" alt="">
+            <img class="vsplash-bg-img" id="vsb-img-2" src="" alt="">
+            <img class="vsplash-bg-img" id="vsb-img-3" src="" alt="">
+            <div class="vsplash-bg-overlay"></div>
+          </div>
+          
+          
+          <!-- Foreground: absolutely centered over the blurred bg -->
+          <div class="vault-splash-inner">
+            <div class="vault-splash-left">
+              <h2 class="vault-splash-title" id="vault-splash-title"></h2>
+              <p class="vault-splash-desc">Free to play right here in your browser, no downloads needed.</p>
+              <div class="vault-splash-cta">
+                <button class="vault-splash-play-btn" id="vault-splash-play-btn">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                  Start
+                </button>
+                <p class="vault-splash-hint">Free to play - no sign-up needed</p>
+              </div>
+            </div>
+            <div class="vault-splash-right">
+              <div class="vault-splash-stack">
+                <div class="vault-splash-card">
+                  <img id="vault-splash-thumb" src="" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          
+        </div>
+
+        <!-- Ad loading overlay -->
+        <div id="vault-ad-loader" class="vault-ad-loader">
+          <div class="vault-ad-spinner"></div>
+        </div>
+        <iframe id="vault-iframe" src="" allow="autoplay; fullscreen; gamepad; cross-origin-isolated" referrerpolicy="strict-origin-when-cross-origin" style="display:none"></iframe>
+        
+      </div>
+      <div class="vault-side-right" id="vault-sidebar-right">
+        <p class="vault-side-label">Up Next</p>
+        <div id="vault-side-cards-right"></div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /vault-overlay --></script><script>(function(){var t=document.getElementById("vault-tpl");if(t){t.insertAdjacentHTML("afterend",t.textContent);t.parentNode.removeChild(t);}})();</script>
+
+<script>
+// Start button: hide the splash and load the game in the frame.
+(function () {
+  var playBtn = document.getElementById('vault-splash-play-btn');
+  if (!playBtn) return;
+  playBtn.addEventListener('click', function () {
+    playBtn.disabled = true;
+    if (typeof _hideSplashAndLaunch === 'function') _hideSplashAndLaunch();
+  });
+})();
+</script>
+
+<!-- Suppress AdSense auto ads (vignette / interstitials) while vault is open -->
+<style>
+body.sc-vault-open #google_vignette,
+body.sc-vault-open #google_esf,
+body.sc-vault-open .google-auto-placed,
+body.sc-vault-open [id^="google_ads_iframe"],
+body.sc-vault-open ins.adsbygoogle[data-anchor-shown="true"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+</style>
+<script>
+(function () {
+  var vaultEl = document.getElementById('vault-overlay');
+  if (!vaultEl) return;
+
+  function pauseAds() {
+    document.body.classList.add('sc-vault-open');
+    try { (window.adsbygoogle = window.adsbygoogle || []).pauseAdRequests = 1; } catch (e) {}
+    // Kill any already-visible overlay ad iframes
+    document.querySelectorAll('#google_vignette, #google_esf').forEach(function (el) {
+      el.style.setProperty('display', 'none', 'important');
+    });
+  }
+
+  function resumeAds() {
+    document.body.classList.remove('sc-vault-open');
+    try { (window.adsbygoogle = window.adsbygoogle || []).pauseAdRequests = 0; } catch (e) {}
+    document.querySelectorAll('#google_vignette, #google_esf').forEach(function (el) {
+      el.style.removeProperty('display');
+    });
+  }
+
+  // aria-hidden is removed when vault opens, set to "true" when vault closes
+  new MutationObserver(function (mutations) {
+    mutations.forEach(function (m) {
+      var hidden = vaultEl.getAttribute('aria-hidden');
+      if (hidden === 'true') { resumeAds(); } else { pauseAds(); }
+    });
+  }).observe(vaultEl, { attributes: true, attributeFilter: ['aria-hidden'] });
+})();
+</script>
+
+<script src="assets/js/vault.js"></script>
+<script src="assets/js/board.js"></script>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><a href="/" class="brand brand-foot"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect x="1" y="3" width="30" height="22" rx="3" fill="#8a5a33"/><rect x="3.5" y="5.5" width="25" height="17" rx="1.5" fill="#2e5641"/><path d="M8 11h5M10.5 8.5v5M18 11h6M8.5 17.5l3.5-.1M18 16h6M18 19h6" stroke="#f4f1e6" stroke-width="1.6" stroke-linecap="round"/><rect x="7" y="25" width="18" height="3" rx="1.5" fill="#c99a63"/></svg><span>Calc<b>Board</b></span></a><p>A free classroom board for drawing, explaining and working out math, with a calculator always within reach.</p></div>
+    <nav class="foot-nav" aria-label="Footer"><a href="/">Board</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a></nav>
+  </div>
+  <div class="wrap foot-base">&copy; 2026 CalcBoard. Free to use, nothing to install.</div>
+</footer>
+
+
+<script>
+(function(){var b=document.getElementById('menu-btn'),s=document.getElementById('mobile-nav');if(!b||!s)return;function set(o){s.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');}
+b.addEventListener('click',function(){set(!s.classList.contains('open'));});s.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});window.addEventListener('resize',function(){if(window.innerWidth>760)set(false);});})();
+</script>
+</body></html>
